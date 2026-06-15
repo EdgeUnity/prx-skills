@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refactor Audit"
+  short_description: "Rank cleanup targets without editing code"
+  default_prompt: "Use $refactor-audit to inspect a repo or module and return ranked cleanup PRs without editing files."

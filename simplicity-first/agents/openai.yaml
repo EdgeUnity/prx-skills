@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simplicity First"
+  short_description: "Implement code with minimal direct changes"
+  default_prompt: "Use $simplicity-first to implement the smallest clear behavior-preserving change."

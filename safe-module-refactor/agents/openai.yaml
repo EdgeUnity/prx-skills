@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe Module Refactor"
+  short_description: "Refactor one module while preserving behavior"
+  default_prompt: "Use $safe-module-refactor to clean up one module with a small behavior-preserving diff."

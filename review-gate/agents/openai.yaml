@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Gate"
+  short_description: "Review and simplify an agent-generated diff"
+  default_prompt: "Use $review-gate after editing to inspect the diff and remove overengineering before finishing."

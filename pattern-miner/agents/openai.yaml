@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pattern Miner"
+  short_description: "Find and follow local codebase patterns"
+  default_prompt: "Use $pattern-miner before editing an unfamiliar area of the codebase."
