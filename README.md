@@ -8,6 +8,11 @@ The goal is not to make agents follow a heavy process. The goal is to give them 
 
 > Prefer the smallest behavior-preserving change that makes the code easier to understand.
 
+## Start here
+
+Agents should first read [`AGENT_GUIDE_ROUTER.md`](AGENT_GUIDE_ROUTER.md), which makes
+[`MASTER_PROMPT.md`](MASTER_PROMPT.md) mandatory and routes them to the focused skill for the task.
+
 ---
 
 ## Why this exists
